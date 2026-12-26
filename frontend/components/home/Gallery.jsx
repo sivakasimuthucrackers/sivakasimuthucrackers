@@ -1,6 +1,8 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
+import { optimizeImageUrl } from "@/utils/images";
 
 const API_URL =
   "https://muthu-crackers-backend.onrender.com/api/gallery/active";
@@ -47,7 +49,28 @@ export default function Gallery() {
   }
 
   if (!items.length) {
-    return null;
+    return (
+      <section className="bg-[#050505] px-5 py-16 text-center text-white">
+        <p className="text-sm font-black uppercase tracking-[4px] text-pink-500">
+          Sivakasi Muthu Crackers Gallery
+        </p>
+        <h2 className="mt-3 text-3xl font-black md:text-5xl">
+          Family Packs, Gift Boxes & Festival Crackers
+        </h2>
+        <p className="mx-auto mt-5 max-w-2xl leading-8 text-gray-400">
+          Fresh shop and product photos are being updated. Meanwhile, explore
+          our Sivakasi crackers catalogue and latest price list.
+        </p>
+        <div className="mt-8 flex flex-wrap justify-center gap-4">
+          <Link href="/products" className="rounded-xl bg-pink-600 px-7 py-4 font-black text-white hover:bg-pink-700">
+            Sivakasi Crackers Online
+          </Link>
+          <Link href="/price-list" className="rounded-xl border border-white/20 px-7 py-4 font-black text-white hover:border-pink-500 hover:text-pink-500">
+            Price List 2027
+          </Link>
+        </div>
+      </section>
+    );
   }
 
   return (
@@ -174,9 +197,12 @@ export default function Gallery() {
                     />
                   ) : (
                     <img
-                      src={mediaUrl}
-                      alt={item.title || "Muthu Crackers Gallery"}
+                      src={optimizeImageUrl(mediaUrl, 900)}
+                      alt={item.title || "Sivakasi Muthu Crackers shop and product gallery"}
                       loading="lazy"
+                      decoding="async"
+                      width="900"
+                      height="563"
                       style={{
                         width: "100%",
                         height: "100%",

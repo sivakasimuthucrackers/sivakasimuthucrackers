@@ -31,6 +31,7 @@ const seoLinks = [
   { href: "/shipping-policy", label: "Crackers Delivery in India" },
   { href: "/about", label: "Sivakasi Fireworks" },
   { href: "/faq", label: "Delivery & Offer FAQ" },
+  { href: "/guides", label: "Sivakasi Crackers Guides" },
 ];
 
 export default function Home() {

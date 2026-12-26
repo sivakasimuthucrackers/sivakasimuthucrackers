@@ -2,27 +2,27 @@ export default function BrandSection() {
   const brands = [
     {
       name: "Vadi Vel",
-      image: "/images/brands/Vadivel.png",
+      image: "/images/brands/Vadivel.webp",
       imageClass: "max-h-12",
     },
     {
       name: "Star Vel",
-      image: "/images/brands/StarVel.png",
+      image: "/images/brands/StarVel.webp",
       imageClass: "max-h-12",
     },
     {
       name: "Wow Star",
-      image: "/images/brands/Wowstar.png",
+      image: "/images/brands/Wowstar.webp",
       imageClass: "max-h-12",
     },
     {
       name: "Bodhi Leaf",
-      image: "/images/brands/BodhiLeaf.png",
+      image: "/images/brands/BodhiLeaf.webp",
       imageClass: "max-h-12",
     },
     {
       name: "Daddy's",
-      image: "/images/brands/Daddys.png",
+      image: "/images/brands/Daddys.webp",
       imageClass: "max-h-12",
     },
   ];
@@ -52,7 +52,11 @@ export default function BrandSection() {
               >
                 <img
                   src={brand.image}
-                  alt={brand.name}
+                  alt={`${brand.name} branded crackers at Sivakasi Muthu Crackers`}
+                  loading="lazy"
+                  decoding="async"
+                  width="320"
+                  height="160"
                   className={`max-h-full max-w-[80%] object-contain ${brand.imageClass}`}
                 />
               </div>

@@ -6,52 +6,52 @@ import { FaArrowRight } from "react-icons/fa";
 const collections = [
   {
     name: "Gift Boxes",
-    image: "/images/hero-products/gift-box.png",
+    image: "/images/hero-products/gift-box.webp",
     category: "GIFT BOX",
   },
   {
     name: "Rockets",
-    image: "/images/hero-products/rocket.png",
+    image: "/images/hero-products/rocket.webp",
     category: "ROCKETS",
   },
   {
     name: "Sparklers",
-    image: "/images/hero-products/sparkler.png",
+    image: "/images/hero-products/sparkler.webp",
     category: "SPARKLERS",
   },
   {
     name: "Flower Pots",
-    image: "/images/hero-products/flower-pot.png",
+    image: "/images/hero-products/flower-pot.webp",
     category: "FLOWER POTS",
   },
   {
     name: "Bombs",
-    image: "/images/hero-products/bomb.png",
+    image: "/images/hero-products/bomb.webp",
     category: "BOMBS",
   },
   {
     name: "Mega Shots",
-    image: "/images/hero-products/mega-shot.png",
+    image: "/images/hero-products/mega-shot.webp",
     category: "MEGA JUMPERS / MULTI COLOUR SHOTS",
   },
   {
     name: "Kids Packs",
-    image: "/images/hero-products/kids-pack.png",
+    image: "/images/hero-products/kids-pack.webp",
     category: "KIDS CRACKERS",
   },
   {
     name: "Combo Packs",
-    image: "/images/hero-products/combo-pack.png",
+    image: "/images/hero-products/combo-pack.webp",
     category: "FESTIVAL COMBOS",
   },
   {
     name: "Fancy Items",
-    image: "/images/hero-products/fancy-item.png",
+    image: "/images/hero-products/fancy-item.webp",
     category: "FANCY ITEMS",
   },
   {
     name: "Festival Packs",
-    image: "/images/hero-products/festival-pack.png",
+    image: "/images/hero-products/festival-pack.webp",
     category: "FAMILY PACK",
   },
 ];
@@ -87,7 +87,11 @@ function CollectionCard({ item, index, mobile = false }) {
 
         <img
           src={item.image}
-          alt={item.name}
+          alt={`${item.name} at Sivakasi Muthu Crackers, Sivakasi`}
+          loading="lazy"
+          decoding="async"
+          width="480"
+          height="480"
           className={`w-auto max-w-full object-contain drop-shadow-[0_16px_20px_rgba(0,0,0,0.45)] transition duration-500 group-hover:scale-110 group-hover:-rotate-2 ${
             mobile
               ? "max-h-20"

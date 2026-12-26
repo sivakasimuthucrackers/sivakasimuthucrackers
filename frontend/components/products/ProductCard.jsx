@@ -10,6 +10,7 @@ import {
   FaShoppingCart,
 } from "react-icons/fa";
 import { useCart } from "@/context/CartContext";
+import { optimizeImageUrl, productImageAlt } from "@/utils/images";
 
 export default function ProductCard({ product }) {
   const { addToCart } = useCart();
@@ -54,8 +55,12 @@ export default function ProductCard({ product }) {
         >
           {product?.image ? (
             <img
-              src={product.image}
-              alt={product?.name || "Product"}
+              src={optimizeImageUrl(product.image, 320)}
+              alt={productImageAlt(product)}
+              loading="lazy"
+              decoding="async"
+              width="320"
+              height="320"
               className="h-full w-full object-contain p-2"
             />
           ) : (
@@ -129,7 +134,7 @@ export default function ProductCard({ product }) {
         <Link href={productLink} className="block">
           <div className="relative flex h-60 items-center justify-center overflow-hidden bg-gradient-to-br from-pink-950 via-black to-orange-950">
             {product?.image ? (
-              <img src={product.image} alt={product?.name || "Product"} className="h-full w-full object-contain p-4 transition duration-300 group-hover:scale-110" />
+              <img src={optimizeImageUrl(product.image, 640)} alt={productImageAlt(product)} loading="lazy" decoding="async" width="640" height="640" className="h-full w-full object-contain p-4 transition duration-300 group-hover:scale-110" />
             ) : (
               <span className="text-8xl">🎆</span>
             )}

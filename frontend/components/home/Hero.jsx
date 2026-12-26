@@ -13,6 +13,7 @@ import {
 const slides = [
   {
     baseName: "bg-1",
+    alt: "Sivakasi crackers celebration at Sivakasi Muthu Crackers",
     badge: "Diwali 2026 Special Sale",
     title: "Celebrate Diwali With",
     highlight: "Muthu Crackers",
@@ -21,6 +22,7 @@ const slides = [
   },
   {
     baseName: "bg-2",
+    alt: "Family pack crackers and festival fireworks in Sivakasi",
     badge: "Family Celebration",
     title: "Create Bright",
     highlight: "Festival Memories",
@@ -29,6 +31,7 @@ const slides = [
   },
   {
     baseName: "bg-3",
+    alt: "Colourful Sivakasi fireworks celebration",
     badge: "Premium Quality",
     title: "Light Up Every",
     highlight: "Happy Moment",
@@ -37,6 +40,7 @@ const slides = [
   },
   {
     baseName: "bg-4",
+    alt: "Kids pack and family crackers celebration in Sivakasi",
     badge: "Factory Direct Price",
     title: "Celebrate Together",
     highlight: "Save More",
@@ -45,6 +49,7 @@ const slides = [
   },
   {
     baseName: "bg-5",
+    alt: "Sivakasi fireworks collection at Sivakasi Muthu Crackers",
     badge: "Up To 80% Discount",
     title: "Sivakasi's Colourful",
     highlight: "Fireworks Collection",
@@ -120,7 +125,7 @@ export default function Hero() {
       <HeroImage
         key={slide.baseName}
         baseName={slide.baseName}
-        alt={slide.highlight}
+        alt={slide.alt}
         priority={currentSlide === 0}
       />
 
@@ -217,12 +222,17 @@ export default function Hero() {
       </button>
 
       <div className="absolute bottom-5 left-1/2 z-20 flex -translate-x-1/2 gap-2">
-        <HeroImage
-        key={slide.baseName}
-        baseName={slide.baseName}
-        alt={slide.highlight}
-        priority={currentSlide === 0}
-      />
+        {slides.map((item, index) => (
+          <button
+            key={item.baseName}
+            type="button"
+            aria-label={`Show slide ${index + 1}`}
+            onClick={() => setCurrentSlide(index)}
+            className={`h-2.5 rounded-full transition-all ${
+              index === currentSlide ? "w-8 bg-pink-500" : "w-2.5 bg-white/50"
+            }`}
+          />
+        ))}
       </div>
 
       <style jsx>{`

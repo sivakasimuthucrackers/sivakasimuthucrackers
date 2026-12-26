@@ -88,6 +88,7 @@ export default function Footer() {
             <Link href="/kids-pack">Kids Pack</Link>
             <Link href="/wholesale">Wholesale</Link>
             <Link href="/faq">FAQ</Link>
+            <Link href="/guides">Crackers Guides</Link>
             <Link href="/price-list">Price List</Link>
             <Link href="/gallery">Gallery</Link>
             <Link href="/safety">Safety Instructions</Link>

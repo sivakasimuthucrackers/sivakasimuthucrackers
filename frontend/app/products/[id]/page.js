@@ -14,6 +14,7 @@ import {
 } from "react-icons/fa";
 
 import { useCart } from "@/context/CartContext";
+import { optimizeImageUrl, productImageAlt } from "@/utils/images";
 
 const API_URL = "https://muthu-crackers-backend.onrender.com";
 const WHATSAPP_NUMBER = "917010400258";
@@ -176,8 +177,12 @@ Please confirm availability and delivery details.`
             >
               {product.image ? (
                 <img
-                  src={product.image}
-                  alt={product.name}
+                  src={optimizeImageUrl(product.image, 1000)}
+                  alt={productImageAlt(product)}
+                  loading="eager"
+                  decoding="async"
+                  width="1000"
+                  height="1000"
                   className="h-full w-full object-contain p-4 transition duration-300 hover:scale-105 md:max-h-[470px] md:p-6"
                 />
               ) : (
@@ -365,8 +370,11 @@ Please confirm availability and delivery details.`
           </button>
 
           <img
-            src={product.image}
-            alt={product.name}
+            src={optimizeImageUrl(product.image, 1400)}
+            alt={productImageAlt(product)}
+            decoding="async"
+            width="1400"
+            height="1400"
             className="max-h-[90vh] max-w-[95vw] object-contain"
           />
         </div>

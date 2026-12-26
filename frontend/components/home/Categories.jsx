@@ -129,7 +129,7 @@ export default function Categories() {
                   {category.image ? (
                     <Image
                       src={optimizeCategoryImage(category.image, 360)}
-                      alt={category.name}
+                      alt={`${category.name} crackers at Sivakasi Muthu Crackers`}
                       fill
                       sizes="155px"
                       loading="lazy"
@@ -175,7 +175,7 @@ export default function Categories() {
                   {category.image ? (
                     <Image
                       src={optimizeCategoryImage(category.image, 480)}
-                      alt={category.name}
+                      alt={`${category.name} crackers at Sivakasi Muthu Crackers`}
                       fill
                       sizes="(min-width: 1024px) 20vw, (min-width: 768px) 33vw, 155px"
                       loading="lazy"

@@ -9,6 +9,7 @@ import {
 } from "react-icons/fa";
 
 import { useCart } from "@/context/CartContext";
+import { optimizeImageUrl, productImageAlt } from "@/utils/images";
 
 const API_URL = "https://muthu-crackers-backend.onrender.com";
 
@@ -70,8 +71,12 @@ export default function BestSellers() {
           <div className="relative flex h-[150px] items-center justify-center overflow-hidden bg-gradient-to-br from-pink-950 to-black">
             {product.image ? (
               <img
-                src={product.image}
-                alt={product.name}
+                src={optimizeImageUrl(product.image, 480)}
+                alt={productImageAlt(product)}
+                loading="lazy"
+                decoding="async"
+                width="480"
+                height="480"
                 className="h-full w-full object-contain p-3"
               />
             ) : (
@@ -156,8 +161,12 @@ export default function BestSellers() {
           <div className="relative flex h-56 items-center justify-center overflow-hidden bg-gradient-to-br from-pink-950 to-black">
             {product.image ? (
               <img
-                src={product.image}
-                alt={product.name}
+                src={optimizeImageUrl(product.image, 640)}
+                alt={productImageAlt(product)}
+                loading="lazy"
+                decoding="async"
+                width="640"
+                height="640"
                 className="h-full w-full object-contain p-4 transition duration-300 group-hover:scale-125 group-hover:rotate-2"
               />
             ) : (
