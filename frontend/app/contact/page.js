@@ -10,7 +10,7 @@ import {
 import { BUSINESS, pageMetadata } from "@/constants/seo";
 
 export const metadata = pageMetadata({
-  title: "Contact Sivakasi Muthu Crackers | Konampatti, Sivakasi – 626189",
+  title: "Crackers Shop in Sivakasi | Sivakasi Muthu Crackers, Konampatti",
   description:
     "Visit Sivakasi Muthu Crackers, 3/270, H6, Near Sankari Marriage Hall, Opp. AJ Polytechnic College, Sattur Road, Konampatti, Sivakasi – 626189. Call 9600333302, WhatsApp 7010400258. Open 9 am–9 pm all days.",
   path: "/contact",
@@ -26,15 +26,16 @@ export default function ContactPage() {
       <div className="container">
         <section className="mx-auto max-w-4xl text-center">
           <p className="font-bold uppercase tracking-[4px] text-pink-500">
-            Visit Our Shop
+            Crackers Shop in Sivakasi
           </p>
           <h1 className="mt-3 text-4xl font-black md:text-6xl">
-            Contact / Visit Our Shop
+            Crackers Shop in Sivakasi
           </h1>
           <p className="mx-auto mt-6 max-w-3xl leading-8 text-gray-300">
-            Sivakasi Muthu Crackers — {BUSINESS.tagline}. Family pack, gift
-            box, kids pack and festival crackers available at our Konampatti
-            shop.
+            Sivakasi Muthu Crackers — {BUSINESS.tagline}. Visit our crackers
+            shop near Sankari Marriage Hall, opposite AJ Polytechnic College,
+            on Sattur Road, Konampatti. Family pack, gift box, kids pack and
+            festival crackers are available.
           </p>
         </section>
 
@@ -95,7 +96,7 @@ export default function ContactPage() {
                 href="/price-list"
                 className="rounded-xl border border-white/20 px-6 py-3 font-black text-white hover:border-pink-500 hover:text-pink-500"
               >
-                Price List
+                Sivakasi Crackers Price List 2027
               </Link>
               <Link
                 href="/track-order"

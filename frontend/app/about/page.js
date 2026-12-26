@@ -12,9 +12,9 @@ const WHATSAPP_NUMBER = "917010400258";
 
 
 export const metadata = pageMetadata({
-  title: "About Sivakasi Muthu Crackers | Konampatti, Sivakasi",
+  title: "Sivakasi Fireworks | About Sivakasi Muthu Crackers",
   description:
-    "About Sivakasi Muthu Crackers, Konampatti, Sivakasi — family packs, gift boxes, kids crackers, wholesale enquiries, All India delivery and shop hours 9 am–9 pm all days.",
+    "Sivakasi fireworks from Sivakasi Muthu Crackers, Konampatti — family packs, gift boxes, kids crackers, wholesale enquiries, All India delivery and shop hours 9 am–9 pm all days.",
   path: "/about",
 });
 
@@ -24,18 +24,18 @@ export default function AboutPage() {
       <div className="container">
         <div className="mx-auto max-w-4xl text-center">
           <p className="font-bold uppercase tracking-[4px] text-pink-500">
-            About Our Company
+            Sivakasi Fireworks
           </p>
 
           <h1 className="mt-3 text-4xl font-black md:text-6xl">
-            Sivakasi Muthu Crackers
+            Sivakasi Fireworks – Sivakasi Muthu Crackers
           </h1>
 
           <p className="mt-6 leading-8 text-gray-300">
-            Sivakasi Muthu Crackers supplies quality crackers, gift boxes,
-            family combo packs and festival products directly from Sivakasi.
-            We serve retail and wholesale customers with competitive prices
-            and dependable service.
+            Sivakasi Muthu Crackers supplies Sivakasi fireworks, crackers,
+            gift boxes, family combo packs and festival products from our
+            Konampatti shop. We serve retail and wholesale customers across
+            India.
           </p>
         </div>
 
@@ -90,7 +90,13 @@ export default function AboutPage() {
               href="/products"
               className="rounded-lg bg-pink-600 px-6 py-4 font-bold hover:bg-pink-700"
             >
-              View Products
+              Sivakasi Crackers Online
+            </Link>
+            <Link
+              href="/contact"
+              className="rounded-lg border border-white/20 px-6 py-4 font-bold hover:border-pink-500 hover:text-pink-500"
+            >
+              Visit Our Sivakasi Shop
             </Link>
 
             <a

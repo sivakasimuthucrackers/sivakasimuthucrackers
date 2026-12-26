@@ -1,9 +1,9 @@
 import { pageMetadata } from "@/constants/seo";
 
 export const metadata = pageMetadata({
-  title: "Sivakasi Pattasu Price List | Sivakasi Muthu Crackers",
+  title: "Sivakasi Crackers Price List 2027 | Sivakasi Muthu Crackers",
   description:
-    "Download the latest Sivakasi pattasu price list from Sivakasi Muthu Crackers, Konampatti. Family pack, gift box, kids pack and festival crackers with MRP and offer prices. WhatsApp 7010400258.",
+    "Download the Sivakasi crackers price list 2027 from Sivakasi Muthu Crackers, Konampatti. Family pack, gift box, kids pack and festival pattasu with MRP and offer prices. WhatsApp 7010400258.",
   path: "/price-list",
 });
 

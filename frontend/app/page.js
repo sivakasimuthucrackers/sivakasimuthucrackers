@@ -14,8 +14,7 @@ import FeaturedCollections from "@/components/home/FeaturedCollections";
 import { BUSINESS, pageMetadata } from "@/constants/seo";
 
 export const metadata = pageMetadata({
-  title:
-    "Sivakasi Muthu Crackers | Buy Sivakasi Crackers Online – Up to 80% Offer",
+  title: "Sivakasi Crackers | Sivakasi Muthu Crackers – Up to 80% Offer",
   description:
     "Sivakasi Muthu Crackers, Konampatti, Sivakasi. Family pack, gift box, kids pack and Deepavali crackers, up to 80% offer on selected products, All India delivery. Call 9600333302, WhatsApp 7010400258. Open 9 am–9 pm all days.",
   path: "/",
@@ -26,7 +25,11 @@ const seoLinks = [
   { href: "/gift-box", label: "Gift Box Crackers" },
   { href: "/kids-pack", label: "Kids Pack Crackers" },
   { href: "/wholesale", label: "Wholesale Crackers" },
-  { href: "/price-list", label: "Sivakasi Pattasu Price List" },
+  { href: "/products", label: "Sivakasi Crackers Online" },
+  { href: "/price-list", label: "Sivakasi Crackers Price List 2027" },
+  { href: "/contact", label: "Crackers Shop in Sivakasi" },
+  { href: "/shipping-policy", label: "Crackers Delivery in India" },
+  { href: "/about", label: "Sivakasi Fireworks" },
   { href: "/faq", label: "Delivery & Offer FAQ" },
 ];
 
@@ -50,7 +53,7 @@ export default function Home() {
             Fun Begins With Us
           </p>
           <h2 className="mt-3 text-3xl font-black md:text-5xl">
-            Sivakasi Muthu Crackers – Konampatti, Sivakasi
+            Sivakasi Crackers at Sivakasi Muthu Crackers
           </h2>
           <p className="mx-auto mt-5 max-w-3xl leading-8 text-gray-300">
             Konampatti, Sivakasi-il irukkura Sivakasi Muthu Crackers-il family

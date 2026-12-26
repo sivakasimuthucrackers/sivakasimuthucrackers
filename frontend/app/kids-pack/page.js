@@ -28,6 +28,30 @@ export default function KidsPackPage() {
           text: "All India delivery is available with a minimum order of ₹3,000.",
         },
       ]}
+      sections={[
+        {
+          title: "Kids Crackers with Safety First",
+          text: "Choose kids pack options from the latest catalogue and always follow the safety instructions on each product. Adults should supervise children at all times and keep crackers away from children when not in use.",
+        },
+      ]}
+      faqs={[
+        {
+          question: "Where can I see kids pack prices?",
+          answer:
+            "Download the Sivakasi crackers price list 2027 to check available kids pack options, MRP and offer prices.",
+        },
+        {
+          question: "Is adult supervision required?",
+          answer:
+            "Yes. Children should always be supervised by adults while using crackers, and product safety instructions must be followed.",
+        },
+      ]}
+      relatedLinks={[
+        { href: "/family-pack", label: "Family Pack Crackers" },
+        { href: "/gift-box", label: "Sivakasi Gift Box Crackers" },
+        { href: "/safety", label: "Cracker Safety Tips" },
+        { href: "/price-list", label: "Sivakasi Crackers Price List 2027" },
+      ]}
     />
   );
 }

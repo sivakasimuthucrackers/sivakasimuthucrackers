@@ -28,6 +28,30 @@ export default function FamilyPackPage() {
           text: "All India delivery is available with a minimum order of ₹3,000.",
         },
       ]}
+      sections={[
+        {
+          title: "Choose a Family Pack for Your Celebration",
+          text: "Check the latest price list for available family pack options, MRP and offer prices. Then WhatsApp your selected pack, city and PIN code to 7010400258 so our team can confirm availability and delivery details.",
+        },
+      ]}
+      faqs={[
+        {
+          question: "How do I choose a family pack?",
+          answer:
+            "Check the Sivakasi crackers price list 2027, compare the available family pack options, and WhatsApp your selection to 7010400258 for confirmation.",
+        },
+        {
+          question: "What is the minimum order for delivery?",
+          answer:
+            "The minimum order is ₹3,000. All India delivery is available, and delivery charge and timing will be confirmed for your destination.",
+        },
+      ]}
+      relatedLinks={[
+        { href: "/gift-box", label: "Sivakasi Gift Box Crackers" },
+        { href: "/kids-pack", label: "Kids Pack Crackers" },
+        { href: "/price-list", label: "Sivakasi Crackers Price List 2027" },
+        { href: "/products", label: "Sivakasi Crackers Online" },
+      ]}
     />
   );
 }

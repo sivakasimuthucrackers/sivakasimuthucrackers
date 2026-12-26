@@ -50,17 +50,19 @@ export default function PriceListPage() {
           <FaFileExcel className="mx-auto text-7xl text-green-500" />
 
           <p className="mt-6 font-bold uppercase tracking-[4px] text-pink-500">
-            Latest Catalogue
+            2027 Catalogue
           </p>
 
           <h1 className="mt-3 text-4xl font-black md:text-5xl">
-            Sivakasi Pattasu Price List
+            Sivakasi Crackers Price List 2027
           </h1>
 
           <p className="mx-auto mt-5 max-w-2xl leading-8 text-gray-400">
-            Download the latest Sivakasi Muthu Crackers catalogue with product
-            names, categories, MRP and offer prices. All India delivery is
-            available with a minimum order of ₹3,000.
+            Download the Sivakasi crackers price list 2027 with product
+            names, categories, MRP and offer prices. Family pack, gift box,
+            kids pack and festival pattasu prices check panna indha catalogue
+            use pannungal. All India delivery is available with a minimum
+            order of ₹3,000.
           </p>
 
           {error && (
@@ -98,6 +100,31 @@ export default function PriceListPage() {
               Request on WhatsApp
             </a>
           </div>
+        </section>
+
+        <section className="mx-auto mt-10 grid max-w-5xl gap-6 md:grid-cols-3">
+          {[
+            {
+              title: "Check MRP & Offer Price",
+              text: "Compare product names, categories, MRP and current offer prices before placing your order.",
+            },
+            {
+              title: "Choose Your Pack",
+              text: "Family pack, gift box, kids pack and individual festival crackers are listed in the catalogue.",
+            },
+            {
+              title: "Confirm on WhatsApp",
+              text: "Send your selected products, city and PIN code to 7010400258. Our team will confirm availability and delivery details.",
+            },
+          ].map((item) => (
+            <article
+              key={item.title}
+              className="rounded-3xl border border-white/10 bg-white/5 p-7"
+            >
+              <h2 className="text-xl font-black">{item.title}</h2>
+              <p className="mt-3 leading-7 text-gray-400">{item.text}</p>
+            </article>
+          ))}
         </section>
       </div>
     </main>

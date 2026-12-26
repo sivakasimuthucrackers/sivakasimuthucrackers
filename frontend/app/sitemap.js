@@ -16,7 +16,7 @@ const staticPages = [
   { path: "/about", changeFrequency: "monthly", priority: 0.65 },
   { path: "/gallery", changeFrequency: "monthly", priority: 0.6 },
   { path: "/safety", changeFrequency: "monthly", priority: 0.6 },
-  { path: "/shipping-policy", changeFrequency: "yearly", priority: 0.4 },
+  { path: "/shipping-policy", changeFrequency: "monthly", priority: 0.75 },
   { path: "/refund-policy", changeFrequency: "yearly", priority: 0.4 },
   { path: "/terms", changeFrequency: "yearly", priority: 0.4 },
   { path: "/privacy", changeFrequency: "yearly", priority: 0.4 },

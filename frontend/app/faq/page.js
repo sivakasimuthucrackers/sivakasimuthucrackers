@@ -86,7 +86,7 @@ export default function FaqPage() {
             href="/price-list"
             className="rounded-xl bg-pink-600 px-7 py-4 font-black text-white hover:bg-pink-700"
           >
-            Sivakasi Pattasu Price List
+            Sivakasi Crackers Price List 2027
           </Link>
           <a
             href={BUSINESS.whatsappUrl}
