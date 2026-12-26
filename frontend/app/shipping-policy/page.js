@@ -1,6 +1,10 @@
-export const metadata = {
-  title: "Shipping Policy | Sivakasi Muthu Crackers",
-};
+import { pageMetadata } from "@/constants/seo";
+export const metadata = pageMetadata({
+  title: "Shipping & Delivery Policy | Sivakasi Muthu Crackers",
+  description:
+    "All India delivery from Sivakasi Muthu Crackers, Konampatti, Sivakasi. Minimum order ₹3,000. Delivery charge and timing are confirmed for your destination.",
+  path: "/shipping-policy",
+});
 
 export default function ShippingPolicyPage() {
   return (
@@ -22,8 +26,9 @@ export default function ShippingPolicyPage() {
             </h2>
 
             <p className="mt-3 leading-8">
-              We deliver crackers to eligible locations as permitted by
-              transport regulations and local government guidelines.
+              All India delivery is available, subject to transport
+              regulations and local government guidelines. The minimum order
+              is ₹3,000.
             </p>
           </section>
 
@@ -67,10 +72,7 @@ export default function ShippingPolicyPage() {
 
             <div className="mt-3 space-y-2">
               <p>
-                Opp AJ Polytechnic College,
-                Near Sankari Mahal,
-                Sattur - Sivakasi Road,
-                Konampatti
+3/270, H6, Near Sankari Marriage Hall, Opp. AJ Polytechnic College, Sattur Road, Konampatti, Sivakasi – 626189, Virudhunagar District, Tamil Nadu
               </p>
 
               <p>Phone : +91 96003 33302</p>

@@ -12,6 +12,7 @@ import {
   FaWhatsapp,
   FaYoutube,
 } from "react-icons/fa";
+import { BUSINESS } from "@/constants/seo";
 
 const API_URL = "https://muthu-crackers-backend.onrender.com";
 
@@ -25,17 +26,12 @@ export default function Footer() {
       .catch(() => {});
   }, []);
 
-  const mapUrl =
-    settings.googleMapsUrl ||
-    "https://www.google.com/maps/search/?api=1&query=" +
-      encodeURIComponent(
-        "Opp AJ Polytechnic College, Near Sankari Mahal, Sattur Sivakasi Road, Konampatti"
-      );
+  const mapUrl = settings.googleMapsUrl || BUSINESS.mapsUrl;
 
   const socialLinks = [
-    { url: settings.facebookUrl, icon: FaFacebookF, label: "Facebook" },
-    { url: settings.instagramUrl, icon: FaInstagram, label: "Instagram" },
-    { url: settings.youtubeUrl, icon: FaYoutube, label: "YouTube" },
+    { url: settings.facebookUrl || BUSINESS.facebookUrl, icon: FaFacebookF, label: "Facebook" },
+    { url: settings.instagramUrl || BUSINESS.instagramUrl, icon: FaInstagram, label: "Instagram" },
+    { url: settings.youtubeUrl || BUSINESS.youtubeUrl, icon: FaYoutube, label: "YouTube" },
   ];
 
   return (
@@ -46,8 +42,14 @@ export default function Footer() {
             Sivakasi Muthu Crackers
           </h2>
 
+          <p className="mt-2 font-bold text-yellow-400">
+            {BUSINESS.tagline}
+          </p>
+
           <p className="mt-4 leading-7 text-gray-400">
             Premium-quality crackers directly from Sivakasi at factory prices.
+            Open {BUSINESS.hours}. All India delivery available, minimum
+            order ₹3,000.
           </p>
 
           <div className="mt-6 flex items-center gap-4 text-lg">
@@ -81,6 +83,11 @@ export default function Footer() {
           <div className="flex flex-col gap-3 text-gray-400">
             <Link href="/about">About Us</Link>
             <Link href="/contact">Contact Us</Link>
+            <Link href="/family-pack">Family Pack</Link>
+            <Link href="/gift-box">Gift Box</Link>
+            <Link href="/kids-pack">Kids Pack</Link>
+            <Link href="/wholesale">Wholesale</Link>
+            <Link href="/faq">FAQ</Link>
             <Link href="/price-list">Price List</Link>
             <Link href="/gallery">Gallery</Link>
             <Link href="/safety">Safety Instructions</Link>
@@ -111,12 +118,7 @@ export default function Footer() {
           <div className="flex flex-col gap-4 text-gray-400">
             <a href={mapUrl} target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 hover:text-pink-500">
               <FaMapMarkerAlt className="mt-1 shrink-0 text-pink-500" />
-              <span>
-                Opp AJ Polytechnic College,<br />
-                Near Sankari Mahal,<br />
-                Sattur - Sivakasi Road,<br />
-                Konampatti
-              </span>
+              <span>{BUSINESS.address}</span>
             </a>
 
             <a href="tel:+919600333302" className="flex items-center gap-3 hover:text-pink-500">

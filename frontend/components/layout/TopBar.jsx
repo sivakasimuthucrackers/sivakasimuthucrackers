@@ -10,6 +10,7 @@ import {
   FaWhatsapp,
   FaYoutube,
 } from "react-icons/fa";
+import { BUSINESS } from "@/constants/seo";
 
 const API_URL = "https://muthu-crackers-backend.onrender.com";
 
@@ -23,12 +24,11 @@ export default function TopBar() {
       .catch(() => {});
   }, []);
 
-const mapUrl =
-  "https://maps.app.goo.gl/uupGzZJEKd1SmNWz6?g_st=aw";
+const mapUrl = BUSINESS.mapsUrl;
   const socialLinks = [
-    { url: settings.facebookUrl, icon: FaFacebookF, label: "Facebook" },
-    { url: settings.instagramUrl, icon: FaInstagram, label: "Instagram" },
-    { url: settings.youtubeUrl, icon: FaYoutube, label: "YouTube" },
+    { url: settings.facebookUrl || BUSINESS.facebookUrl, icon: FaFacebookF, label: "Facebook" },
+    { url: settings.instagramUrl || BUSINESS.instagramUrl, icon: FaInstagram, label: "Instagram" },
+    { url: settings.youtubeUrl || BUSINESS.youtubeUrl, icon: FaYoutube, label: "YouTube" },
   ];
 
   return (

@@ -6,14 +6,17 @@ import {
   FaTruck,
   FaWhatsapp,
 } from "react-icons/fa";
+import { pageMetadata } from "@/constants/seo";
 
 const WHATSAPP_NUMBER = "917010400258";
 
-export const metadata = {
-  title: "About Us | Sivakasi Muthu Crackers",
+
+export const metadata = pageMetadata({
+  title: "About Sivakasi Muthu Crackers | Konampatti, Sivakasi",
   description:
-    "Learn about Sivakasi Muthu Crackers, our factory-direct prices, quality products and customer service.",
-};
+    "About Sivakasi Muthu Crackers, Konampatti, Sivakasi — family packs, gift boxes, kids crackers, wholesale enquiries, All India delivery and shop hours 9 am–9 pm all days.",
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (

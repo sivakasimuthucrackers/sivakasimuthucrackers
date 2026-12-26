@@ -1,6 +1,10 @@
-export const metadata = {
+import { pageMetadata } from "@/constants/seo";
+export const metadata = pageMetadata({
   title: "Privacy Policy | Sivakasi Muthu Crackers",
-};
+  description:
+    "Privacy policy for Sivakasi Muthu Crackers, Konampatti, Sivakasi.",
+  path: "/privacy",
+});
 
 export default function PrivacyPage() {
   return (
@@ -80,8 +84,7 @@ export default function PrivacyPage() {
 
             <div className="mt-3 space-y-2 leading-8">
               <p>
-                Opp AJ Polytechnic College, Near Sankari Mahal,
-                Sattur - Sivakasi Road, Konampatti
+                3/270, H6, Near Sankari Marriage Hall, Opp. AJ Polytechnic College, Sattur Road, Konampatti, Sivakasi – 626189, Virudhunagar District, Tamil Nadu
               </p>
 
               <p>Phone: +91 96003 33302</p>

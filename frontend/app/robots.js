@@ -1,15 +1,13 @@
+import { SITE_URL } from "@/constants/seo";
+
 export default function robots() {
   return {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: [
-        "/admin/",
-        "/checkout",
-        "/cart",
-      ],
+      disallow: ["/admin/"],
     },
-    sitemap:
-      "https://www.sivakasimuthucrackers.com/sitemap.xml",
+    sitemap: `${SITE_URL}/sitemap.xml`,
+    host: SITE_URL,
   };
 }

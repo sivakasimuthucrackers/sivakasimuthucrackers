@@ -54,12 +54,13 @@ export default function PriceListPage() {
           </p>
 
           <h1 className="mt-3 text-4xl font-black md:text-5xl">
-            Muthu Crackers Price List
+            Sivakasi Pattasu Price List
           </h1>
 
           <p className="mx-auto mt-5 max-w-2xl leading-8 text-gray-400">
-            Download our latest product catalogue with product names,
-            categories, MRP and offer prices.
+            Download the latest Sivakasi Muthu Crackers catalogue with product
+            names, categories, MRP and offer prices. All India delivery is
+            available with a minimum order of ₹3,000.
           </p>
 
           {error && (

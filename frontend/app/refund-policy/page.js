@@ -1,6 +1,10 @@
-export const metadata = {
-  title: "Refund Policy | Sivakasi Muthu Crackers",
-};
+import { pageMetadata } from "@/constants/seo";
+export const metadata = pageMetadata({
+  title: "Refund & Cancellation Policy | Sivakasi Muthu Crackers",
+  description:
+    "Refund and cancellation policy for Sivakasi Muthu Crackers, Konampatti, Sivakasi.",
+  path: "/refund-policy",
+});
 
 export default function RefundPolicyPage() {
   return (
@@ -81,8 +85,7 @@ export default function RefundPolicyPage() {
 
             <div className="mt-3 space-y-2 leading-8">
               <p>
-                Opp AJ Polytechnic College, Near Sankari Mahal,
-                Sattur - Sivakasi Road, Konampatti
+                3/270, H6, Near Sankari Marriage Hall, Opp. AJ Polytechnic College, Sattur Road, Konampatti, Sivakasi – 626189, Virudhunagar District, Tamil Nadu
               </p>
 
               <p>Phone: +91 96003 33302</p>

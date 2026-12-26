@@ -10,7 +10,7 @@ import {
 } from "react-icons/fa";
 
 const GOOGLE_REVIEWS_URL =
-  "https://maps.app.goo.gl/PkjgREw9GKr2fRKh6?g_st=ac";
+  "https://maps.app.goo.gl/X37Pw6upmqWb7od68";
 
 const reviews = [
   {
@@ -57,7 +57,7 @@ export default function Testimonials() {
         <div className="mx-auto max-w-3xl text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-yellow-400/25 bg-yellow-400/10 px-3 py-1.5 text-xs font-black text-yellow-300">
             <FaGoogle />
-            5.0 Google Rating
+            4.9 Google Rating
           </div>
 
           <p className="mt-4 text-xs font-bold uppercase tracking-[4px] text-pink-500">
@@ -65,7 +65,7 @@ export default function Testimonials() {
           </p>
 
           <h2 className="mt-2 text-2xl font-black leading-tight md:text-5xl">
-            Trusted by 57+ Happy Customers
+            Rated 4.9 on Google
           </h2>
 
           <p className="mx-auto mt-3 max-w-xl text-sm leading-6 text-gray-400 md:text-base">
@@ -135,7 +135,7 @@ export default function Testimonials() {
             </div>
 
             <p className="mt-2 text-sm font-black">
-              5.0 from 57 Google Reviews
+              4.9 from 64 Google Reviews
             </p>
 
             <a

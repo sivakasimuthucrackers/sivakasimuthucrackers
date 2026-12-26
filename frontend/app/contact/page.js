@@ -1,145 +1,121 @@
-"use client";
-
-import { useState } from "react";
+import Link from "next/link";
 import {
-  FaBox,
-  FaSearch,
+  FaClock,
+  FaEnvelope,
+  FaMapMarkerAlt,
+  FaPhoneAlt,
   FaTruck,
+  FaWhatsapp,
 } from "react-icons/fa";
+import { BUSINESS, pageMetadata } from "@/constants/seo";
 
-const API_URL = "https://muthu-crackers-backend.onrender.com/api/orders";
+export const metadata = pageMetadata({
+  title: "Contact Sivakasi Muthu Crackers | Konampatti, Sivakasi – 626189",
+  description:
+    "Visit Sivakasi Muthu Crackers, 3/270, H6, Near Sankari Marriage Hall, Opp. AJ Polytechnic College, Sattur Road, Konampatti, Sivakasi – 626189. Call 9600333302, WhatsApp 7010400258. Open 9 am–9 pm all days.",
+  path: "/contact",
+});
 
-export default function OrderTrackingPage() {
-  const [identifier, setIdentifier] = useState("");
-  const [order, setOrder] = useState(null);
-  const [loading, setLoading] = useState(false);
-  const [error, setError] = useState("");
+const mapEmbedUrl = `https://www.google.com/maps?q=${encodeURIComponent(
+  `Sivakasi Muthu Crackers, ${BUSINESS.address}`
+)}&output=embed`;
 
-  async function searchOrder(event) {
-    event.preventDefault();
-
-    if (!identifier.trim()) {
-      setError("Enter your order number or order ID.");
-      return;
-    }
-
-    try {
-      setLoading(true);
-      setError("");
-      setOrder(null);
-
-      const response = await fetch(
-        `${API_URL}/track/${encodeURIComponent(identifier.trim())}`
-      );
-
-      const data = await response.json();
-
-      if (!response.ok) {
-        throw new Error(data.message || "Order not found");
-      }
-
-      setOrder(data.order);
-    } catch (error) {
-      setError(error.message);
-    } finally {
-      setLoading(false);
-    }
-  }
-
+export default function ContactPage() {
   return (
     <main className="min-h-screen bg-[#080808] py-16 md:py-20">
       <div className="container">
-        <div className="mx-auto max-w-3xl">
-          <div className="text-center">
-            <FaTruck className="mx-auto text-6xl text-pink-500" />
+        <section className="mx-auto max-w-4xl text-center">
+          <p className="font-bold uppercase tracking-[4px] text-pink-500">
+            Visit Our Shop
+          </p>
+          <h1 className="mt-3 text-4xl font-black md:text-6xl">
+            Contact / Visit Our Shop
+          </h1>
+          <p className="mx-auto mt-6 max-w-3xl leading-8 text-gray-300">
+            Sivakasi Muthu Crackers — {BUSINESS.tagline}. Family pack, gift
+            box, kids pack and festival crackers available at our Konampatti
+            shop.
+          </p>
+        </section>
 
-            <h1 className="mt-5 text-4xl font-black md:text-5xl">
-              Track Your Order
-            </h1>
+        <section className="mx-auto mt-12 grid max-w-6xl gap-6 lg:grid-cols-2">
+          <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
+            <h2 className="text-2xl font-black">Shop Details</h2>
 
-            <p className="mt-4 text-gray-400">
-              Enter the order number received after checkout.
-            </p>
-          </div>
-
-          <form
-            onSubmit={searchOrder}
-            className="mt-10 rounded-3xl border border-white/10 bg-white/5 p-6 md:p-8"
-          >
-            <div className="flex flex-col gap-4 sm:flex-row">
-              <input
-                type="text"
-                placeholder="Example: MUTHU-12345"
-                value={identifier}
-                onChange={(event) => setIdentifier(event.target.value)}
-                className="min-w-0 flex-1 rounded-xl border border-white/10 bg-black/40 px-5 py-4 text-white outline-none placeholder:text-gray-500 focus:border-pink-500"
-              />
-
-              <button
-                type="submit"
-                disabled={loading}
-                className="inline-flex items-center justify-center gap-2 rounded-xl bg-pink-600 px-7 py-4 font-black hover:bg-pink-700 disabled:opacity-60"
+            <div className="mt-7 space-y-6 text-gray-300">
+              <p className="flex items-start gap-4 leading-8">
+                <FaMapMarkerAlt className="mt-2 shrink-0 text-pink-500" />
+                <span>{BUSINESS.address}</span>
+              </p>
+              <p className="flex items-center gap-4">
+                <FaClock className="shrink-0 text-pink-500" />
+                <span>{BUSINESS.hours}</span>
+              </p>
+              <p className="flex items-start gap-4 leading-8">
+                <FaTruck className="mt-2 shrink-0 text-pink-500" />
+                <span>
+                  All India delivery available. Minimum order ₹3,000.
+                </span>
+              </p>
+              <a
+                href={BUSINESS.phoneHref}
+                className="flex items-center gap-4 hover:text-pink-500"
               >
-                <FaSearch />
-                {loading ? "Searching..." : "Track Order"}
-              </button>
+                <FaPhoneAlt className="shrink-0 text-pink-500" />
+                <span>{BUSINESS.phoneDisplay}</span>
+              </a>
+              <a
+                href={BUSINESS.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-4 hover:text-green-500"
+              >
+                <FaWhatsapp className="shrink-0 text-green-500" />
+                <span>{BUSINESS.whatsappDisplay}</span>
+              </a>
+              <a
+                href={`mailto:${BUSINESS.email}`}
+                className="flex items-start gap-4 break-all hover:text-pink-500"
+              >
+                <FaEnvelope className="mt-1 shrink-0 text-pink-500" />
+                <span>{BUSINESS.email}</span>
+              </a>
             </div>
 
-            {error && (
-              <p className="mt-5 rounded-xl bg-red-600/20 p-4 text-red-400">
-                {error}
-              </p>
-            )}
+            <div className="mt-8 flex flex-wrap gap-4">
+              <a
+                href={BUSINESS.mapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-xl bg-pink-600 px-6 py-3 font-black text-white hover:bg-pink-700"
+              >
+                Open Google Maps
+              </a>
+              <Link
+                href="/price-list"
+                className="rounded-xl border border-white/20 px-6 py-3 font-black text-white hover:border-pink-500 hover:text-pink-500"
+              >
+                Price List
+              </Link>
+              <Link
+                href="/track-order"
+                className="rounded-xl border border-white/20 px-6 py-3 font-black text-white hover:border-pink-500 hover:text-pink-500"
+              >
+                Track Your Order
+              </Link>
+            </div>
+          </div>
 
-            {order && (
-              <section className="mt-7 rounded-2xl border border-pink-500/20 bg-black/30 p-6">
-                <div className="flex flex-wrap items-start justify-between gap-5">
-                  <div>
-                    <p className="text-sm text-pink-500">Order Number</p>
-                    <h2 className="mt-1 text-2xl font-black">
-                      {order.orderNumber || order._id}
-                    </h2>
-                  </div>
-
-                  <span className="rounded-full bg-green-500/15 px-4 py-2 font-black text-green-400">
-                    {order.orderStatus}
-                  </span>
-                </div>
-
-                <div className="mt-6 grid gap-4 sm:grid-cols-2">
-                  <p>
-                    <span className="text-gray-400">Customer:</span>{" "}
-                    <strong>{order.customer?.name}</strong>
-                  </p>
-
-                  <p>
-                    <span className="text-gray-400">Mobile:</span>{" "}
-                    <strong>{order.customer?.mobile}</strong>
-                  </p>
-
-                  <p>
-                    <span className="text-gray-400">Total:</span>{" "}
-                    <strong className="text-yellow-400">
-                      ₹{Number(order.totalAmount || 0).toLocaleString("en-IN")}
-                    </strong>
-                  </p>
-
-                  <p>
-                    <span className="text-gray-400">Payment:</span>{" "}
-                    <strong>{order.paymentStatus}</strong>
-                  </p>
-                </div>
-              </section>
-            )}
-
-            {!order && !error && (
-              <div className="mt-7 flex items-center justify-center gap-3 text-gray-500">
-                <FaBox />
-                Your order status will appear here.
-              </div>
-            )}
-          </form>
-        </div>
+          <div className="min-h-[420px] overflow-hidden rounded-3xl border border-white/10 bg-white/5">
+            <iframe
+              title="Sivakasi Muthu Crackers location map"
+              src={mapEmbedUrl}
+              className="h-full min-h-[420px] w-full border-0"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
+        </section>
       </div>
     </main>
   );

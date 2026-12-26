@@ -4,12 +4,14 @@ import {
   FaFireExtinguisher,
   FaChild,
 } from "react-icons/fa";
+import { pageMetadata } from "@/constants/seo";
 
-export const metadata = {
-  title: "Safety Instructions | Sivakasi Muthu Crackers",
+export const metadata = pageMetadata({
+  title: "Cracker Safety Instructions | Sivakasi Muthu Crackers",
   description:
-    "Read important cracker safety guidelines before using fireworks.",
-};
+    "Read important cracker and fireworks safety instructions from Sivakasi Muthu Crackers before celebrating with your family.",
+  path: "/safety",
+});
 
 const safetyTips = [
   "Always burst crackers in an open outdoor area.",

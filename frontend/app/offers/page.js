@@ -5,14 +5,16 @@ import {
   FaTruck,
   FaWhatsapp,
 } from "react-icons/fa";
+import { pageMetadata } from "@/constants/seo";
 
 const WHATSAPP_NUMBER = "917010400258";
 
-export const metadata = {
-  title: "Festival Offers | Sivakasi Muthu Crackers",
+export const metadata = pageMetadata({
+  title: "Crackers Offers in Sivakasi | Up to 80% Offer – Muthu Crackers",
   description:
-    "Latest Diwali festival offers from Sivakasi Muthu Crackers.",
-};
+    "Latest crackers offers at Sivakasi Muthu Crackers, Konampatti. Up to 80% offer on selected products, family packs, gift boxes and All India delivery. Minimum order ₹3,000.",
+  path: "/offers",
+});
 
 const offers = [
   {

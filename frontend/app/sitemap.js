@@ -1,72 +1,93 @@
-export default function sitemap() {
-  const baseUrl = "https://www.sivakasimuthucrackers.com";
+import { SITE_URL } from "@/constants/seo";
 
-  return [
+const API_URL = "https://muthu-crackers-backend.onrender.com";
+
+const staticPages = [
+  { path: "", changeFrequency: "weekly", priority: 1 },
+  { path: "/products", changeFrequency: "daily", priority: 0.9 },
+  { path: "/price-list", changeFrequency: "weekly", priority: 0.9 },
+  { path: "/family-pack", changeFrequency: "weekly", priority: 0.85 },
+  { path: "/gift-box", changeFrequency: "weekly", priority: 0.85 },
+  { path: "/kids-pack", changeFrequency: "weekly", priority: 0.85 },
+  { path: "/wholesale", changeFrequency: "weekly", priority: 0.85 },
+  { path: "/offers", changeFrequency: "weekly", priority: 0.8 },
+  { path: "/contact", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/faq", changeFrequency: "monthly", priority: 0.75 },
+  { path: "/about", changeFrequency: "monthly", priority: 0.65 },
+  { path: "/gallery", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/safety", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/shipping-policy", changeFrequency: "yearly", priority: 0.4 },
+  { path: "/refund-policy", changeFrequency: "yearly", priority: 0.4 },
+  { path: "/terms", changeFrequency: "yearly", priority: 0.4 },
+  { path: "/privacy", changeFrequency: "yearly", priority: 0.4 },
+];
+
+async function fetchProductPage(page) {
+  const response = await fetch(
+    `${API_URL}/api/products?page=${page}&limit=100`,
     {
-      url: baseUrl,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 1,
-    },
-    {
-      url: `${baseUrl}/products`,
-      lastModified: new Date(),
-      changeFrequency: "daily",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/offers`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/price-list`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/about`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.6,
-    },
-    {
-      url: `${baseUrl}/contact`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/safety`,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 0.6,
-    },
-    {
-      url: `${baseUrl}/terms`,
-      lastModified: new Date(),
-      changeFrequency: "yearly",
-      priority: 0.4,
-    },
-    {
-      url: `${baseUrl}/privacy`,
-      lastModified: new Date(),
-      changeFrequency: "yearly",
-      priority: 0.4,
-    },
-    {
-      url: `${baseUrl}/shipping-policy`,
-      lastModified: new Date(),
-      changeFrequency: "yearly",
-      priority: 0.4,
-    },
-    {
-      url: `${baseUrl}/refund-policy`,
-      lastModified: new Date(),
-      changeFrequency: "yearly",
-      priority: 0.4,
-    },
-  ];
+      next: { revalidate: 3600 },
+      signal: AbortSignal.timeout(30000),
+    }
+  );
+
+  if (!response.ok) {
+    throw new Error(`Product sitemap request failed: ${response.status}`);
+  }
+
+  return response.json();
+}
+
+async function getProductPages() {
+  try {
+    const firstPage = await fetchProductPage(1);
+    let products = firstPage.products || [];
+    const totalPages = Number(firstPage.pages || 1);
+
+    if (totalPages > 1) {
+      const remainingPages = await Promise.all(
+        Array.from({ length: totalPages - 1 }, (_, index) =>
+          fetchProductPage(index + 2)
+        )
+      );
+      remainingPages.forEach((page) => {
+        products = products.concat(page.products || []);
+      });
+    }
+
+    const uniqueProducts = Array.from(
+      new Map(
+        products
+          .filter((product) => product?._id && product.isActive !== false)
+          .map((product) => [product._id, product])
+      ).values()
+    );
+
+    return uniqueProducts.map((product) => {
+      const modified = new Date(product.updatedAt || product.createdAt);
+      return {
+        url: `${SITE_URL}/products/${product._id}`,
+        lastModified: Number.isNaN(modified.getTime())
+          ? new Date()
+          : modified,
+        changeFrequency: "weekly",
+        priority: 0.6,
+      };
+    });
+  } catch {
+    return [];
+  }
+}
+
+export default async function sitemap() {
+  const now = new Date();
+  const pages = staticPages.map((page) => ({
+    url: `${SITE_URL}${page.path}`,
+    lastModified: now,
+    changeFrequency: page.changeFrequency,
+    priority: page.priority,
+  }));
+  const productPages = await getProductPages();
+
+  return [...pages, ...productPages];
 }
