@@ -12,7 +12,7 @@ export default function ShippingPolicyPage() {
     <main className="min-h-screen bg-[#080808] py-16">
       <div className="container max-w-4xl">
         <p className="font-bold uppercase tracking-[4px] text-pink-500">
-          All India Delivery
+          Delivery Across India
         </p>
 
         <h1 className="mt-3 text-4xl font-black md:text-6xl">
@@ -34,8 +34,8 @@ export default function ShippingPolicyPage() {
             </h2>
 
             <p className="mt-3 leading-8">
-              All India delivery is available, subject to transport
-              regulations and local government guidelines. The minimum order
+              Delivery is available across permitted areas in India, subject to permitted areas, transport
+              regulations and local government guidelines. We do not dispatch to areas where cracker sale or transport is restricted. This website accepts enquiries only; please do not pay until our team confirms your enquiry. The minimum order
               is ₹3,000.
             </p>
           </section>

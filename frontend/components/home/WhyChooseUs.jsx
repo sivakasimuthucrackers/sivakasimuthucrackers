@@ -23,7 +23,7 @@ const items = [
     number: "03",
     icon: FaShippingFast,
     title: "Safe Packing",
-    text: "Careful packing with All India delivery available.",
+    text: "Careful packing with Delivery across permitted areas in India.",
   },
   {
     number: "04",

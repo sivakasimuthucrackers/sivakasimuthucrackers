@@ -3,9 +3,9 @@ import ProductList from "@/components/products/ProductList";
 import { pageMetadata } from "@/constants/seo";
 
 export const metadata = pageMetadata({
-  title: "Buy Sivakasi Crackers Online | Sivakasi Muthu Crackers Products",
+  title: "Sivakasi Crackers Online Enquiry | Sivakasi Muthu Crackers Products",
   description:
-    "Buy Sivakasi crackers online from Sivakasi Muthu Crackers, Konampatti. Family packs, gift boxes, kids crackers and festival pattasu with up to 80% offer on selected products and All India delivery.",
+    "Enquire about Sivakasi crackers online from Sivakasi Muthu Crackers, Konampatti. Family packs, gift boxes, kids crackers and festival pattasu with up to 80% offer on selected products and Delivery across permitted areas in India.",
   path: "/products",
 });
 
@@ -32,12 +32,12 @@ export default function ProductsPage() {
 
         <section className="mx-auto mt-14 max-w-5xl rounded-3xl border border-white/10 bg-white/5 p-8 text-center">
           <h2 className="text-2xl font-black md:text-3xl">
-            Order Sivakasi Crackers Online
+            Enquire About Sivakasi Crackers Online
           </h2>
           <p className="mx-auto mt-4 max-w-3xl leading-8 text-gray-300">
             Product select panni price list check pannungal. Order confirm
             seiya 9600333302 number-ku call alladhu 7010400258 number-ku
-            WhatsApp seiyungal. All India delivery available; minimum order
+            WhatsApp seiyungal. Delivery across permitted areas in India; minimum order
             ₹3,000. Delivery charge and timing unga destination poruthu
             confirm seivom.
           </p>

@@ -220,7 +220,7 @@ export default function BestSellers() {
             }`}
           >
             {isAdded ? <FaCheck /> : <FaShoppingCart />}
-            {isAdded ? "Added to Cart" : "Add to Cart"}
+            {isAdded ? "Added to Cart" : "Add to Enquiry List"}
           </button>
 
           <Link

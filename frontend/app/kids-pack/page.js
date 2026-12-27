@@ -4,7 +4,7 @@ import { pageMetadata } from "@/constants/seo";
 export const metadata = pageMetadata({
   title: "Kids Pack Crackers in Sivakasi | Sivakasi Muthu Crackers",
   description:
-    "Kids pack crackers at Sivakasi Muthu Crackers, Konampatti, Sivakasi. Up to 80% offer on selected products, All India delivery, minimum order ₹3,000. WhatsApp 7010400258.",
+    "Kids pack crackers at Sivakasi Muthu Crackers, Konampatti, Sivakasi. Up to 80% offer on selected products, Delivery across permitted areas in India, minimum order ₹3,000. WhatsApp 7010400258.",
   path: "/kids-pack",
 });
 
@@ -24,8 +24,8 @@ export default function KidsPackPage() {
           text: "Children should always be supervised by adults while using crackers.",
         },
         {
-          title: "All India Delivery",
-          text: "All India delivery is available with a minimum order of ₹3,000.",
+          title: "Delivery Across India",
+          text: "Delivery is available across permitted areas in India with a minimum order of ₹3,000.",
         },
       ]}
       sections={[

@@ -16,7 +16,7 @@ import { BUSINESS, pageMetadata } from "@/constants/seo";
 export const metadata = pageMetadata({
   title: "Sivakasi Crackers | Sivakasi Muthu Crackers – Up to 80% Offer",
   description:
-    "Sivakasi Muthu Crackers, Konampatti, Sivakasi. Family pack, gift box, kids pack and Deepavali crackers, up to 80% offer on selected products, All India delivery. Call 9600333302, WhatsApp 7010400258. Open 9 am–9 pm all days.",
+    "Sivakasi Muthu Crackers, Konampatti, Sivakasi. Family pack, gift box, kids pack and Deepavali crackers, up to 80% offer on selected products, Delivery across permitted areas in India. Call 9600333302, WhatsApp 7010400258. Open 9 am–9 pm all days.",
   path: "/",
 });
 

@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Shopping Cart | Sivakasi Muthu Crackers",
+  title: "Enquiry List | Sivakasi Muthu Crackers",
   robots: {
     index: false,
     follow: false,

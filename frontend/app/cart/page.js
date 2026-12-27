@@ -27,7 +27,7 @@ export default function CartPage() {
           <FaShoppingBag className="mx-auto text-7xl text-pink-500" />
 
           <h1 className="mt-6 text-4xl font-black">
-            Your Cart is Empty
+            Your Enquiry List is Empty
           </h1>
 
           <p className="mt-3 text-gray-400">
@@ -39,7 +39,7 @@ export default function CartPage() {
             className="mt-8 inline-flex items-center gap-2 rounded-xl bg-pink-600 px-7 py-4 font-black hover:bg-pink-700"
           >
             <FaArrowLeft />
-            Shop Products
+            Browse Products
           </Link>
         </div>
       </main>
@@ -56,7 +56,7 @@ export default function CartPage() {
             </p>
 
             <h1 className="mt-2 text-3xl font-black md:text-5xl">
-              Shopping Cart
+              Enquiry List
             </h1>
 
             <p className="mt-2 text-sm text-gray-400 md:mt-3 md:text-base">
@@ -70,7 +70,7 @@ export default function CartPage() {
             className="inline-flex items-center gap-2 rounded-xl border border-pink-500 px-4 py-3 text-sm font-black text-pink-500 transition hover:bg-pink-500 hover:text-white md:px-5 md:text-base"
           >
             <FaArrowLeft />
-            Continue Shopping
+            Continue Browsing
           </Link>
         </div>
 
@@ -253,7 +253,7 @@ export default function CartPage() {
 
           <aside className="h-fit rounded-2xl border border-pink-500/20 bg-gradient-to-b from-white/10 to-white/5 p-5 shadow-xl md:rounded-3xl md:p-6 xl:sticky xl:top-28">
             <h2 className="text-xl font-black md:text-2xl">
-              Order Summary
+              Enquiry Summary
             </h2>
 
             <div className="mt-5 space-y-3 border-b border-white/10 pb-5 md:mt-6 md:space-y-4 md:pb-6">
@@ -269,7 +269,7 @@ export default function CartPage() {
             </div>
 
             <div className="mt-5 flex items-end justify-between gap-4 md:mt-6">
-              <span className="font-bold md:text-lg">Cart Total</span>
+              <span className="font-bold md:text-lg">Estimated Total</span>
 
               <span className="text-2xl font-black text-yellow-400 md:text-3xl">
                 ₹{Number(cartTotal || 0).toLocaleString("en-IN")}
@@ -285,7 +285,7 @@ export default function CartPage() {
               href="/checkout"
               className="mt-6 block rounded-xl bg-pink-600 px-5 py-3.5 text-center font-black transition hover:bg-pink-700 md:mt-7 md:py-4 md:text-lg"
             >
-              Proceed to Checkout
+              Send Order Enquiry
             </Link>
 
             <a

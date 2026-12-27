@@ -9,7 +9,7 @@ const features = [
   {
     icon: FaTruck,
     title: "Delivery Support",
-    text: "All India delivery available",
+    text: "Delivery across permitted areas in India",
   },
   {
     icon: FaShieldAlt,

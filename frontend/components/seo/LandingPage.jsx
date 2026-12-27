@@ -141,7 +141,7 @@ export default function LandingPage({
           </h2>
           <p className="mx-auto mt-4 max-w-3xl leading-8 text-gray-300">
             {BUSINESS.address}. Open {BUSINESS.hours}. Up to 80% offer on
-            selected products, All India delivery available, minimum order
+            selected products, Delivery across permitted areas in India, minimum order
             ₹3,000.
           </p>
           <div className="mt-7 flex flex-wrap justify-center gap-4">

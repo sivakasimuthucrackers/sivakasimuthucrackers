@@ -12,7 +12,7 @@ export default function Page() {
   return (
     <GuidePage
       title="Crackers Delivery in India Guide"
-      intro="All India delivery available. Aana delivery charge and timing destination, order size and transport availability poruthu maarum."
+      intro="Delivery across permitted areas in India. Aana delivery charge and timing destination, order size and transport availability poruthu maarum."
       path="/guides/crackers-delivery-in-india-guide"
       sections={[
         { title: "1. Check the Minimum Order", text: "The minimum order is ₹3,000. Use the latest price list to select products and estimate your order value before sending the enquiry." },

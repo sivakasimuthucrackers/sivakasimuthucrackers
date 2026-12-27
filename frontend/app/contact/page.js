@@ -55,7 +55,7 @@ export default function ContactPage() {
               <p className="flex items-start gap-4 leading-8">
                 <FaTruck className="mt-2 shrink-0 text-pink-500" />
                 <span>
-                  All India delivery available. Minimum order ₹3,000.
+                  Delivery across permitted areas in India. Minimum order ₹3,000.
                 </span>
               </p>
               <a

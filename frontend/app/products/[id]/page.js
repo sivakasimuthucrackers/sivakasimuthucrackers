@@ -325,7 +325,7 @@ Please confirm availability and delivery details.`
     className="flex items-center justify-center gap-2 rounded-xl bg-pink-600 px-3 py-3.5 text-sm font-black transition hover:bg-pink-700 disabled:cursor-not-allowed disabled:opacity-50 md:gap-3 md:px-6 md:py-4 md:text-lg"
   >
     <FaShoppingCart />
-    Add to Cart
+    Add to Enquiry List
   </button>
 
   <button
@@ -334,7 +334,7 @@ Please confirm availability and delivery details.`
     disabled={!isInStock}
     className="rounded-xl bg-yellow-400 px-3 py-3.5 text-sm font-black text-black transition hover:bg-yellow-300 disabled:cursor-not-allowed disabled:opacity-50 md:px-6 md:py-4 md:text-lg"
   >
-    Buy Now
+    Send Enquiry
   </button>
 </div>
 

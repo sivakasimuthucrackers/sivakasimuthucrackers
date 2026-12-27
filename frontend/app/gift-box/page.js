@@ -4,7 +4,7 @@ import { pageMetadata } from "@/constants/seo";
 export const metadata = pageMetadata({
   title: "Sivakasi Gift Box Crackers | Sivakasi Muthu Crackers",
   description:
-    "Sivakasi gift box crackers for Deepavali, New Year and festival gifting from Sivakasi Muthu Crackers, Konampatti. Up to 80% offer on selected products and All India delivery.",
+    "Sivakasi gift box crackers for Deepavali, New Year and festival gifting from Sivakasi Muthu Crackers, Konampatti. Up to 80% offer on selected products and Delivery across permitted areas in India.",
   path: "/gift-box",
 });
 
@@ -24,8 +24,8 @@ export default function GiftBoxPage() {
           text: "For bulk or corporate gift box enquiries, call or WhatsApp our shop for current availability.",
         },
         {
-          title: "All India Delivery",
-          text: "All India delivery is available with a minimum order of ₹3,000.",
+          title: "Delivery Across India",
+          text: "Delivery is available across permitted areas in India with a minimum order of ₹3,000.",
         },
       ]}
       sections={[
@@ -52,7 +52,7 @@ export default function GiftBoxPage() {
         {
           question: "Is delivery available outside Tamil Nadu?",
           answer:
-            "All India delivery is available with a minimum order of ₹3,000. Delivery charge and timing will be confirmed for your destination.",
+            "Delivery is available across permitted areas in India with a minimum order of ₹3,000. Delivery charge and timing will be confirmed for your destination.",
         },
       ]}
       relatedLinks={[

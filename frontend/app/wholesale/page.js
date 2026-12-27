@@ -4,7 +4,7 @@ import { pageMetadata } from "@/constants/seo";
 export const metadata = pageMetadata({
   title: "Sivakasi Crackers Wholesale | Sivakasi Muthu Crackers",
   description:
-    "Sivakasi crackers wholesale enquiries for shops, resellers and bulk orders at Sivakasi Muthu Crackers, Konampatti. All India delivery available. Call 9600333302 or WhatsApp 7010400258.",
+    "Sivakasi crackers wholesale enquiries for shops, resellers and bulk orders at Sivakasi Muthu Crackers, Konampatti. Delivery across permitted areas in India. Call 9600333302 or WhatsApp 7010400258.",
   path: "/wholesale",
 });
 
@@ -24,8 +24,8 @@ export default function WholesalePage() {
           text: "Download the Sivakasi crackers price list before sending your bulk order enquiry.",
         },
         {
-          title: "All India Delivery",
-          text: "All India delivery is available. Delivery charge and timing will be confirmed for your destination and order.",
+          title: "Delivery Across India",
+          text: "Delivery is available across permitted areas in India. Delivery charge and timing will be confirmed for your destination and order.",
         },
       ]}
       sections={[
@@ -45,9 +45,9 @@ export default function WholesalePage() {
             "WhatsApp your product list, quantity, city and PIN code to 7010400258. Our team will confirm current availability and wholesale price details.",
         },
         {
-          question: "Is All India delivery available for bulk orders?",
+          question: "Is Delivery across permitted areas in India for bulk orders?",
           answer:
-            "Yes, All India delivery is available. Delivery charge and timing depend on the destination and order, so our team will confirm them for your enquiry.",
+            "Yes, Delivery is available across permitted areas in India. Delivery charge and timing depend on the destination and order, so our team will confirm them for your enquiry.",
         },
         {
           question: "Where is the wholesale crackers shop located?",

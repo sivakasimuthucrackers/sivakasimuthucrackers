@@ -200,7 +200,7 @@ export default function Categories() {
                     </h3>
 
                     <div className="mt-4 flex items-center gap-2 text-sm font-black text-yellow-300 transition duration-300 group-hover:gap-4">
-                      Shop Products
+                      Browse Products
                       <FaArrowRight />
                     </div>
                   </div>

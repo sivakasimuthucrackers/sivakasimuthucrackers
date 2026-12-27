@@ -32,7 +32,7 @@ export async function generateMetadata({ params }) {
   const price = Number(product.offerPrice || 0);
   const description =
     product.description ||
-    `${product.name} from Sivakasi Muthu Crackers, Konampatti, Sivakasi.${price ? ` Offer price ₹${price.toLocaleString("en-IN")}.` : ""} All India delivery available, minimum order ₹3,000.`;
+    `${product.name} from Sivakasi Muthu Crackers, Konampatti, Sivakasi.${price ? ` Offer price ₹${price.toLocaleString("en-IN")}.` : ""} Delivery across permitted areas in India, minimum order ₹3,000.`;
 
   return {
     ...pageMetadata({

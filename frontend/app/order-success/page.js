@@ -37,7 +37,7 @@ function OrderSuccessContent() {
 
         <div className="mx-auto mt-7 max-w-md rounded-2xl border border-white/10 bg-black/30 p-5">
           <p className="text-sm text-gray-400">
-            Order Number
+            Enquiry Number
           </p>
 
           <p className="mt-2 break-all text-2xl font-black text-yellow-400">
@@ -77,7 +77,7 @@ function OrderSuccessContent() {
             className="flex items-center justify-center gap-2 rounded-xl bg-pink-600 px-5 py-4 font-black transition hover:bg-pink-700"
           >
             <FaShoppingBag />
-            Continue Shopping
+            Continue Browsing
           </Link>
 
           <a

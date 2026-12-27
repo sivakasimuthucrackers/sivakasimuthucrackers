@@ -61,7 +61,7 @@ export default function PriceListPage() {
             Download the Sivakasi crackers price list 2027 with product
             names, categories, MRP and offer prices. Family pack, gift box,
             kids pack and festival pattasu prices check panna indha catalogue
-            use pannungal. All India delivery is available with a minimum
+            use pannungal. Delivery is available across permitted areas in India with a minimum
             order of ₹3,000.
           </p>
 

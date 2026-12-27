@@ -12,7 +12,7 @@ const WHATSAPP_NUMBER = "917010400258";
 export const metadata = pageMetadata({
   title: "Crackers Offers in Sivakasi | Up to 80% Offer – Muthu Crackers",
   description:
-    "Latest crackers offers at Sivakasi Muthu Crackers, Konampatti. Up to 80% offer on selected products, family packs, gift boxes and All India delivery. Minimum order ₹3,000.",
+    "Latest crackers offers at Sivakasi Muthu Crackers, Konampatti. Up to 80% offer on selected products, family packs, gift boxes and Delivery across permitted areas in India. Minimum order ₹3,000.",
   path: "/offers",
 });
 

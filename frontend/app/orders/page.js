@@ -81,7 +81,7 @@ export default function OrderTrackingPage() {
                 className="inline-flex items-center justify-center gap-2 rounded-xl bg-pink-600 px-7 py-4 font-black hover:bg-pink-700 disabled:opacity-60"
               >
                 <FaSearch />
-                {loading ? "Searching..." : "Track Order"}
+                {loading ? "Searching..." : "Track Enquiry"}
               </button>
             </div>
 
@@ -95,7 +95,7 @@ export default function OrderTrackingPage() {
               <section className="mt-7 rounded-2xl border border-pink-500/20 bg-black/30 p-6">
                 <div className="flex flex-wrap items-start justify-between gap-5">
                   <div>
-                    <p className="text-sm text-pink-500">Order Number</p>
+                    <p className="text-sm text-pink-500">Enquiry Number</p>
                     <h2 className="mt-1 text-2xl font-black">
                       {order.orderNumber || order._id}
                     </h2>

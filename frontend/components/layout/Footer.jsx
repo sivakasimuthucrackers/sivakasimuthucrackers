@@ -48,7 +48,7 @@ export default function Footer() {
 
           <p className="mt-4 leading-7 text-gray-400">
             Premium-quality crackers directly from Sivakasi at factory prices.
-            Open {BUSINESS.hours}. All India delivery available, minimum
+            Open {BUSINESS.hours}. Delivery across permitted areas in India, minimum
             order ₹3,000.
           </p>
 
@@ -104,8 +104,8 @@ export default function Footer() {
             <Link href="/offers">Festival Offers</Link>
             <Link href="/shipping-policy">Shipping Policy</Link>
             <Link href="/refund-policy">Refund Policy</Link>
-            <Link href="/cart">Shopping Cart</Link>
-            <Link href="/orders">Track Order</Link>
+            <Link href="/cart">Enquiry List</Link>
+            <Link href="/orders">Track Enquiry</Link>
 
             <a href={mapUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-pink-500">
               <FaMapMarkedAlt />

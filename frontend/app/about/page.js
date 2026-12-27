@@ -14,7 +14,7 @@ const WHATSAPP_NUMBER = "917010400258";
 export const metadata = pageMetadata({
   title: "Sivakasi Fireworks | About Sivakasi Muthu Crackers",
   description:
-    "Sivakasi fireworks from Sivakasi Muthu Crackers, Konampatti — family packs, gift boxes, kids crackers, wholesale enquiries, All India delivery and shop hours 9 am–9 pm all days.",
+    "Sivakasi fireworks from Sivakasi Muthu Crackers, Konampatti — family packs, gift boxes, kids crackers, wholesale enquiries, Delivery across permitted areas in India and shop hours 9 am–9 pm all days.",
   path: "/about",
 });
 

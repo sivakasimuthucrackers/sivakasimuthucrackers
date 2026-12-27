@@ -4,7 +4,7 @@ import { BUSINESS, pageMetadata } from "@/constants/seo";
 export const metadata = pageMetadata({
   title: "FAQ | Sivakasi Muthu Crackers – Delivery, Offer, Shop Hours",
   description:
-    "Sivakasi Muthu Crackers FAQ: shop hours 9 am–9 pm all days, All India delivery, minimum order ₹3,000 and up to 80% offer on selected products. Call 9600333302.",
+    "Sivakasi Muthu Crackers FAQ: shop hours 9 am–9 pm all days, Delivery across permitted areas in India, minimum order ₹3,000 and up to 80% offer on selected products. Call 9600333302.",
   path: "/faq",
 });
 
@@ -17,7 +17,7 @@ const faqs = [
   {
     question: "Delivery enga ellam undu?",
     answer:
-      "All India delivery undu. Minimum order ₹3,000. Delivery charge and timing unga destination and order poruthu confirm seivom.",
+      "Delivery across permitted areas in India undu. Minimum order ₹3,000. Delivery charge and timing unga destination and order poruthu confirm seivom.",
   },
   {
     question: "Offer enna?",

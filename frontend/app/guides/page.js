@@ -4,7 +4,7 @@ import { pageMetadata } from "@/constants/seo";
 export const metadata = pageMetadata({
   title: "Sivakasi Crackers Guides | Sivakasi Muthu Crackers",
   description:
-    "Useful Sivakasi crackers guides for family packs, wholesale orders and All India delivery from Sivakasi Muthu Crackers, Konampatti.",
+    "Useful Sivakasi crackers guides for family packs, wholesale orders and Delivery across permitted areas in India from Sivakasi Muthu Crackers, Konampatti.",
   path: "/guides",
 });
 

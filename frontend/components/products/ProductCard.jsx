@@ -177,7 +177,7 @@ export default function ProductCard({ product }) {
             } disabled:cursor-not-allowed disabled:bg-gray-700 disabled:text-gray-400`}
           >
             {added ? <FaCheck /> : <FaShoppingCart />}
-            {added ? "Added to Cart" : isAvailable ? "Add to Cart" : "Out of Stock"}
+            {added ? "Added to Cart" : isAvailable ? "Add to Enquiry List" : "Out of Stock"}
           </button>
 
           <Link href={productLink} className="mt-3 flex w-full items-center justify-center gap-2 rounded-xl border border-pink-500 px-5 py-3 font-black text-pink-500 transition hover:bg-pink-500 hover:text-white">

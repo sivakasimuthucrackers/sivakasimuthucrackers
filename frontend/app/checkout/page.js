@@ -7,7 +7,6 @@ import {
   FaCheckCircle,
   FaExclamationTriangle,
   FaTimes,
-  FaWallet,
   FaWhatsapp,
 } from "react-icons/fa";
 
@@ -15,20 +14,7 @@ import { useCart } from "@/context/CartContext";
 
 const API_URL = "https://muthu-crackers-backend.onrender.com";
 
-const paymentOptions = [
-  {
-    value: "UPI",
-    label: "PhonePe / Google Pay",
-    description: "Scan QR or pay to 7010400258 or 7871916863",
-    icon: FaWallet,
-  },
-  {
-    value: "WhatsApp Confirmation",
-    label: "Confirm on WhatsApp",
-    description: "Send the payment screenshot on WhatsApp",
-    icon: FaWhatsapp,
-  },
-];
+
 
 export default function CheckoutPage() {
   const {
@@ -81,7 +67,7 @@ export default function CheckoutPage() {
           }));
         }
       } catch (error) {
-        console.error("Unable to load checkout settings:", error);
+        console.error("Unable to load enquiry settings:", error);
       }
     }
 
@@ -121,7 +107,7 @@ export default function CheckoutPage() {
       if (currentCartTotal < 5000) {
         setAppliedCoupon(null);
         setCouponMessage(
-          "MUTHU2026 requires a cart total of ₹5,000 or more."
+          "MUTHU2026 requires an enquiry total of ₹5,000 or more."
         );
         return;
       }
@@ -237,7 +223,7 @@ export default function CheckoutPage() {
         paymentMethod: form.paymentMethod,
         paymentStatus: "Pending",
         orderStatus: "Pending",
-        notes: form.notes.trim(),
+        notes: `Website order enquiry only. Confirm stock, delivery and payment offline. ${form.notes.trim()}`.trim(),
       };
 
       const response = await fetch(`${API_URL}/api/orders`, {
@@ -257,7 +243,7 @@ export default function CheckoutPage() {
           return;
         }
 
-        throw new Error(data.message || "Unable to place the order.");
+        throw new Error(data.message || "Unable to send the enquiry.");
       }
 
       setSuccessOrder(data.order);
@@ -269,8 +255,8 @@ clearCart();
         }, 700);
       }
     } catch (error) {
-      console.error("Checkout error:", error);
-      setFormError(error.message || "Unable to place the order.");
+      console.error("Enquiry error:", error);
+      setFormError(error.message || "Unable to send the enquiry.");
     } finally {
       setSubmitting(false);
     }
@@ -281,14 +267,14 @@ clearCart();
       <main className="flex min-h-screen items-center justify-center bg-[#080808] px-5 py-16 text-white">
         <div className="text-center">
           <FaCheckCircle className="mx-auto text-6xl text-pink-500" />
-          <h1 className="mt-5 text-3xl font-black">Your Cart is Empty</h1>
-          <p className="mt-2 text-gray-400">Add products before checkout.</p>
+          <h1 className="mt-5 text-3xl font-black">Your Enquiry List is Empty</h1>
+          <p className="mt-2 text-gray-400">Add products before sending an enquiry.</p>
           <Link
             href="/products"
             className="mt-6 inline-flex items-center gap-2 rounded-xl bg-pink-600 px-6 py-3 font-black"
           >
             <FaArrowLeft />
-            Shop Products
+            Browse Products
           </Link>
         </div>
       </main>
@@ -301,28 +287,27 @@ clearCart();
         <div className="w-full max-w-xl rounded-3xl border border-green-500/30 bg-white/5 p-6 text-center shadow-2xl md:p-10">
           <FaCheckCircle className="mx-auto text-6xl text-green-500" />
           <p className="mt-5 text-xs font-bold uppercase tracking-[3px] text-green-400">
-            Order Created Successfully
+            Enquiry Sent Successfully
           </p>
           <h1 className="mt-2 text-3xl font-black">Thank You!</h1>
           <p className="mt-4 text-gray-300">
-            Your order has been saved. Customer and admin email notifications
-            are now processed by the backend.
+            Your enquiry has been saved. Our team will confirm stock, delivery availability, transport charges and payment details by phone or WhatsApp.
           </p>
           <div className="mt-6 rounded-2xl border border-white/10 bg-black/30 p-4">
-            <p className="text-sm text-gray-400">Order Number</p>
+            <p className="text-sm text-gray-400">Enquiry Number</p>
             <p className="mt-1 text-xl font-black text-yellow-400">
               {successOrder.orderNumber}
             </p>
           </div>
           <p className="mt-4 text-sm text-gray-400">
-            WhatsApp will open automatically for order confirmation.
+            WhatsApp will open automatically to confirm your enquiry.
           </p>
           <div className="mt-7 grid gap-3 sm:grid-cols-2">
             <Link
               href="/products"
               className="rounded-xl border border-pink-500 px-5 py-3 font-black text-pink-500"
             >
-              Continue Shopping
+              Continue Browsing
             </Link>
             <Link
               href={`/track-order?order=${encodeURIComponent(
@@ -330,7 +315,7 @@ clearCart();
               )}`}
               className="rounded-xl bg-pink-600 px-5 py-3 font-black"
             >
-              Track Order
+              Track Enquiry
             </Link>
           </div>
         </div>
@@ -346,14 +331,14 @@ clearCart();
           className="mb-5 inline-flex items-center gap-2 text-sm font-bold text-pink-500"
         >
           <FaArrowLeft />
-          Back to Cart
+          Back to Enquiry List
         </Link>
 
         <div className="mb-6">
           <p className="text-xs font-bold uppercase tracking-[3px] text-pink-500">
-            Complete Your Order
+            Send Your Enquiry
           </p>
-          <h1 className="mt-2 text-3xl font-black">Checkout</h1>
+          <h1 className="mt-2 text-3xl font-black">Order Enquiry</h1>
         </div>
 
         <form
@@ -362,12 +347,12 @@ clearCart();
         >
           <div className="space-y-6">
             <section className="rounded-2xl border border-white/10 bg-white/5 p-4 md:p-6">
-              <h2 className="text-xl font-black">Customer & Delivery Details</h2>
+              <h2 className="text-xl font-black">Customer & Delivery Enquiry Details</h2>
 
               {!minimumReached && (
                 <div className="mt-4 rounded-xl border border-red-500/30 bg-red-500/10 p-4 text-sm text-red-300">
                   <p className="font-black">
-                    Minimum order value is ₹
+                    Minimum enquiry value is ₹
                     {minimumOrderValue.toLocaleString("en-IN")}
                   </p>
                   <p className="mt-1">
@@ -393,43 +378,25 @@ clearCart();
                 <input name="gstNumber" placeholder="Customer GST Number (Optional)" value={form.gstNumber} onChange={handleChange} className="rounded-lg border border-white/10 bg-black/40 px-3 py-3 text-sm uppercase outline-none focus:border-pink-500" />
               </div>
 
-              <textarea required name="address" placeholder="Complete Delivery Address" value={form.address} onChange={handleChange} rows="3" className="mt-4 w-full rounded-lg border border-white/10 bg-black/40 px-3 py-3 text-sm outline-none focus:border-pink-500" />
-              <textarea name="notes" placeholder="Order Notes (Optional)" value={form.notes} onChange={handleChange} rows="2" className="mt-4 w-full rounded-lg border border-white/10 bg-black/40 px-3 py-3 text-sm outline-none focus:border-pink-500" />
+              <textarea required name="address" placeholder="Complete Address" value={form.address} onChange={handleChange} rows="3" className="mt-4 w-full rounded-lg border border-white/10 bg-black/40 px-3 py-3 text-sm outline-none focus:border-pink-500" />
+              <textarea name="notes" placeholder="Enquiry Notes (Optional)" value={form.notes} onChange={handleChange} rows="2" className="mt-4 w-full rounded-lg border border-white/10 bg-black/40 px-3 py-3 text-sm outline-none focus:border-pink-500" />
             </section>
 
-            <section className="rounded-2xl border border-white/10 bg-white/5 p-4 md:p-6">
-              <h2 className="text-xl font-black">Payment Method</h2>
-
-              <div className="mt-4 grid gap-3">
-                {paymentOptions.map(({ value, label, description, icon: Icon }) => (
-                  <label key={value} className={`cursor-pointer rounded-xl border p-4 ${form.paymentMethod === value ? "border-pink-500 bg-pink-500/10" : "border-white/10 bg-black/20"}`}>
-                    <input type="radio" name="paymentMethod" value={value} checked={form.paymentMethod === value} onChange={handleChange} className="sr-only" />
-                    <div className="flex items-start gap-3">
-                      <Icon className="mt-1 text-xl text-pink-500" />
-                      <div>
-                        <h3 className="font-bold">{label}</h3>
-                        <p className="mt-1 text-sm text-gray-400">{description}</p>
-                      </div>
-                    </div>
-                  </label>
-                ))}
-              </div>
-
+            <section className="rounded-2xl border border-yellow-500/30 bg-yellow-500/10 p-4 md:p-6">
+              <h2 className="text-xl font-black">Enquiry Confirmation</h2>
+              <p className="mt-3 leading-7 text-gray-300">This website accepts order enquiries only. Please do not make any payment until our team confirms stock, delivery availability, transport charges and payment details by phone or WhatsApp.</p>
+              <p className="mt-2 leading-7 text-gray-300">Delivery is subject to permitted areas, local rules and approved goods-transport availability.</p>
               <div className="mt-5 rounded-xl border border-white/10 bg-black/20 p-4">
-                <h3 className="text-lg font-black">Scan & Pay</h3>
-                <div className="mt-3 flex justify-center">
-                  <img src="/images/phonepe-qr.jpg" alt="PhonePe QR Code" className="w-full max-w-[220px] rounded-lg bg-white p-2" />
-                </div>
-                <div className="mt-4 rounded-lg border border-pink-500/20 bg-pink-500/10 p-3 text-center">
-                  <p className="text-xs text-gray-300">Google Pay Number</p>
-                  <p className="mt-1 text-lg font-black text-yellow-400">7010400258 or 7871916863</p>
-                </div>
+                <h3 className="text-lg font-black">Scan &amp; Pay</h3>
+                <p className="mt-2 text-sm text-gray-300">Shop confirmation-ku apram indha QR scan panni pay pannungal. Payment screenshot WhatsApp-la anuppungal.</p>
+                <div className="mt-3 flex justify-center"><img src="/images/phonepe-qr.jpg" alt="Sivakasi Muthu Crackers UPI QR Code" className="w-full max-w-[220px] rounded-lg bg-white p-2" /></div>
+                <div className="mt-4 rounded-lg border border-pink-500/20 bg-pink-500/10 p-3 text-center"><p className="text-xs text-gray-300">Google Pay / PhonePe Number</p><p className="mt-1 text-lg font-black text-yellow-400">7010400258</p></div>
               </div>
             </section>
           </div>
 
           <aside className="h-fit rounded-2xl border border-pink-500/20 bg-gradient-to-b from-white/10 to-white/5 p-4 shadow-xl xl:sticky xl:top-24">
-            <h2 className="text-xl font-black">Order Summary</h2>
+            <h2 className="text-xl font-black">Enquiry Summary</h2>
 
             <div className="mt-4 max-h-[320px] space-y-3 overflow-y-auto pr-1">
               {cartItems.map((item) => (
@@ -498,7 +465,7 @@ clearCart();
               </div>
 
               <div className="mt-4 flex items-center justify-between gap-3">
-                <span className="text-sm text-gray-300">Cart Subtotal</span>
+                <span className="text-sm text-gray-300">Enquiry Subtotal</span>
                 <span className="font-bold">
                   ₹{currentCartTotal.toLocaleString("en-IN")}
                 </span>
@@ -516,7 +483,7 @@ clearCart();
               )}
 
               <div className="mt-3 flex items-end justify-between gap-3 border-t border-white/10 pt-3">
-                <span className="font-black">Final Total</span>
+                <span className="font-black">Estimated Total</span>
                 <span className="text-2xl font-black text-yellow-400">
                   ₹{finalTotal.toLocaleString("en-IN")}
                 </span>
@@ -529,19 +496,19 @@ clearCart();
 
             <button type="submit" disabled={submitting} className="mt-5 flex w-full items-center justify-center gap-2 rounded-xl bg-green-500 px-4 py-3 text-base font-black transition hover:bg-green-600 disabled:cursor-not-allowed disabled:opacity-60">
               <FaWhatsapp />
-              {submitting ? "Placing Order..." : "Place Order & Open WhatsApp"}
+              {submitting ? "Sending Enquiry..." : "Send Enquiry & Open WhatsApp"}
             </button>
 
             {!minimumReached && (
               <p className="mt-3 text-center text-xs font-bold text-red-400">
-                Add ₹{remainingAmount.toLocaleString("en-IN")} more before checkout.
+                Add ₹{remainingAmount.toLocaleString("en-IN")} more before sending the enquiry.
               </p>
             )}
 
             <div className="mt-4 space-y-1 text-xs text-gray-400">
               <p>Phone: +91 96003 33302</p>
               <p>WhatsApp: +91 70104 00258</p>
-              <p>Google Pay: 7010400258 or 7871916863</p>
+              <p>Google Pay: 7010400258</p>
             </div>
           </aside>
         </form>
@@ -559,7 +526,7 @@ clearCart();
               The minimum order value is <strong className="text-yellow-400">₹{minimumOrderValue.toLocaleString("en-IN")}</strong>.
             </p>
             <p className="mt-2 text-sm text-gray-400">
-              Your current cart total is ₹{currentCartTotal.toLocaleString("en-IN")}. Please add ₹{remainingAmount.toLocaleString("en-IN")} more.
+              Your current enquiry total is ₹{currentCartTotal.toLocaleString("en-IN")}. Please add ₹{remainingAmount.toLocaleString("en-IN")} more.
             </p>
             <div className="mt-6 grid gap-3 sm:grid-cols-2">
               <button type="button" onClick={() => setMinimumModalOpen(false)} className="rounded-xl border border-white/10 px-5 py-3 font-black text-gray-300">

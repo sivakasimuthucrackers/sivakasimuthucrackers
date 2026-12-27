@@ -60,7 +60,7 @@ export default function GuidePage({ title, intro, path, sections, relatedLinks }
           <h2 className="text-2xl font-black">Need Help Choosing?</h2>
           <p className="mx-auto mt-4 max-w-2xl leading-8 text-gray-300">
             Call {BUSINESS.phoneDisplay} or WhatsApp {BUSINESS.whatsappDisplay}.
-            Shop open {BUSINESS.hours}. All India delivery available, minimum
+            Shop open {BUSINESS.hours}. Delivery across permitted areas in India, minimum
             order ₹3,000.
           </p>
         </section>

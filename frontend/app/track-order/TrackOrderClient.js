@@ -164,7 +164,7 @@ export default function TrackOrderClient() {
             </div>
 
             <div className="mt-6 grid gap-3 sm:grid-cols-2">
-              <Detail label="Order Number" value={order.orderNumber} />
+              <Detail label="Enquiry Number" value={order.orderNumber} />
 
               <Detail
                 label="Customer"
